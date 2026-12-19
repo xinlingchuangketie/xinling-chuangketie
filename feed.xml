@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>心灵创可贴</title>
+    <link>https://xinlingchuangketie.github.io/xinling-chuangketie/</link>
+    <atom:link href="https://xinlingchuangketie.github.io/xinling-chuangketie/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>一档温暖的心理学科普小节目：每期讲清一个心理学概念，再配一个贴近生活的小故事。心受伤的时候，贴一下，慢慢好。由沐沐和小哲主持。</description>
+    <language>zh-CN</language>
+    <copyright>© 2026 心灵创可贴</copyright>
+    <itunes:author>沐沐和小哲</itunes:author>
+    <itunes:summary>一档温暖的心理学科普小节目：每期讲清一个心理学概念，再配一个贴近生活的小故事。心受伤的时候，贴一下，慢慢好。由沐沐和小哲主持。</itunes:summary>
+    <itunes:owner>
+      <itunes:name>心灵创可贴</itunes:name>
+      <itunes:email>worldpen.chen@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://xinlingchuangketie.github.io/xinling-chuangketie/cover.jpg"/>
+    <itunes:category text="Health &amp; Fitness">
+      <itunes:category text="Mental Health"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>你讨厌的那个人，身上有你的影子</title>
+      <description>沐沐和小哲用大白话聊荣格的「阴影」：为什么我们对某些人反应特别大？一个小故事，带你认识自己藏起来的那部分。</description>
+      <itunes:summary>沐沐和小哲用大白话聊荣格的「阴影」：为什么我们对某些人反应特别大？一个小故事，带你认识自己藏起来的那部分。</itunes:summary>
+      <itunes:author>沐沐和小哲</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1432622489939848/6bab45c6-7229-4448-b545-b12464bf4549/ep-15e47d9b-3101-4ba4-9559-da9ac3f3e43f.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">5d8f1239-715b-4a47-85c7-0fd020eeac95</guid>
+      <pubDate>Sat, 19 Dec 2026 19:16:54 +0000</pubDate>
+      <itunes:duration>00:09:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
