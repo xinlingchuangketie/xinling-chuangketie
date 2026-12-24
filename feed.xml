@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>心灵创可贴</title>
+    <title>心灵创可贴 Soul Bandage</title>
     <link>https://xinlingchuangketie.github.io/xinling-chuangketie/</link>
     <atom:link href="https://xinlingchuangketie.github.io/xinling-chuangketie/feed.xml" rel="self" type="application/rss+xml"/>
     <description>一档温暖的心理学科普小节目：每期讲清一个心理学概念，再配一个贴近生活的小故事。心受伤的时候，贴一下，慢慢好。由沐沐和小哲主持。</description>
     <language>zh-CN</language>
-    <copyright>© 2026 心灵创可贴</copyright>
+    <copyright>© 2026 心灵创可贴 Soul Bandage</copyright>
     <itunes:author>沐沐和小哲</itunes:author>
     <itunes:summary>一档温暖的心理学科普小节目：每期讲清一个心理学概念，再配一个贴近生活的小故事。心受伤的时候，贴一下，慢慢好。由沐沐和小哲主持。</itunes:summary>
     <itunes:owner>
-      <itunes:name>心灵创可贴</itunes:name>
+      <itunes:name>心灵创可贴 Soul Bandage</itunes:name>
       <itunes:email>worldpen.chen@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:image href="https://xinlingchuangketie.github.io/xinling-chuangketie/cover.jpg"/>
